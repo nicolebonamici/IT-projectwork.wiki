@@ -1,4 +1,4 @@
-# Welcome to the **IT-projectwork wiki* *! 
+# Welcome to the *IT-projectwork wiki*! 
 
 ## _Here will be explained how our project works_ 
 
